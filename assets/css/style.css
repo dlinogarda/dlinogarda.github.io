@@ -149,6 +149,12 @@ h1, h2, h3, h4, h5, h6 {
   padding: 0 15px;
   background: #040b14;
   overflow-y: auto;
+  overscroll-behavior: contain; /* the page behind stays still */
+  scrollbar-width: thin;
+  scrollbar-color: #149ddd #1b2130; /* visible scroll bar on short screens */
+}
+@media (min-width: 1200px) {
+  #header { bottom: 51px; } /* ends above the fixed copyright line, so the last item is never covered */
 }
 #header .profile img {
   margin: 15px auto;
